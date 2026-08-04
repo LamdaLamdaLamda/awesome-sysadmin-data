@@ -1,0 +1,15 @@
+name: portmortem
+description: Find out who's holding your port — and kill it if you need to. A fast, scriptable CLI for port forensics.
+licenses:
+  - MIT
+platforms:
+  - Rust
+tags:
+  - Troubleshooting
+source_code_url: https://github.com/LamdaLamdaLamda/portmortem
+stargazers_count: 2
+updated_at: '2026-08-03'
+archived: false
+current_release:
+  tag: '1.0.0'
+  published_at: '2026-08-03'
